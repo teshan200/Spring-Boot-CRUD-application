@@ -1,0 +1,8 @@
+com\teshan\studentapi\controller\StudentController.class
+com\teshan\studentapi\StudentApiApplication.class
+com\teshan\studentapi\service\StudentService.class
+com\teshan\studentapi\config\SQLiteIdentityColumnSupport.class
+com\teshan\studentapi\model\Student.class
+com\teshan\studentapi\repository\StudentRepository.class
+com\teshan\studentapi\exception\StudentNotFoundException.class
+com\teshan\studentapi\config\SQLiteDialect.class
